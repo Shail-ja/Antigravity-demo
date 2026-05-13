@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p001",
+    "name": "Organic Bananas",
+    "category": "Fruits & Vegetables",
+    "price": 1.29,
+    "unit": "bunch",
+    "emoji": "🍌",
+    "description": "Sweet and perfectly ripe organic bananas. Great for smoothies, baking, or a quick snack.",
+    "inStock": true
+  },
+  {
+    "id": "p002",
+    "name": "Fresh Strawberries",
+    "category": "Fruits & Vegetables",
+    "price": 3.99,
+    "unit": "16 oz",
+    "emoji": "🍓",
+    "description": "Juicy, hand-picked strawberries bursting with flavor. Perfect for desserts and salads.",
+    "inStock": true
+  },
+  {
+    "id": "p003",
+    "name": "Avocados",
+    "category": "Fruits & Vegetables",
+    "price": 1.49,
+    "unit": "each",
+    "emoji": "🥑",
+    "description": "Creamy Hass avocados, ready to eat. Ideal for guacamole, toast, and salads.",
+    "inStock": true
+  },
+  {
+    "id": "p004",
+    "name": "Baby Spinach",
+    "category": "Fruits & Vegetables",
+    "price": 2.99,
+    "unit": "5 oz",
+    "emoji": "🥬",
+    "description": "Tender baby spinach leaves, triple-washed and ready to eat. Rich in iron and vitamins.",
+    "inStock": true
+  },
+  {
+    "id": "p005",
+    "name": "Red Bell Peppers",
+    "category": "Fruits & Vegetables",
+    "price": 1.79,
+    "unit": "each",
+    "emoji": "🫑",
+    "description": "Crisp and sweet red bell peppers. Perfect for stir-fries, salads, and roasting.",
+    "inStock": true
+  },
+  {
+    "id": "p006",
+    "name": "Whole Milk",
+    "category": "Dairy & Eggs",
+    "price": 4.29,
+    "unit": "gallon",
+    "emoji": "🥛",
+    "description": "Farm-fresh whole milk with rich, creamy flavor. Hormone-free and pasteurized.",
+    "inStock": true
+  },
+  {
+    "id": "p007",
+    "name": "Free-Range Eggs",
+    "category": "Dairy & Eggs",
+    "price": 5.49,
+    "unit": "dozen",
+    "emoji": "🥚",
+    "description": "Grade A free-range eggs from pasture-raised hens. Rich golden yolks.",
+    "inStock": true
+  },
+  {
+    "id": "p008",
+    "name": "Greek Yogurt",
+    "category": "Dairy & Eggs",
+    "price": 3.49,
+    "unit": "32 oz",
+    "emoji": "🍶",
+    "description": "Thick, creamy Greek yogurt with live active cultures. High in protein.",
+    "inStock": true
+  },
+  {
+    "id": "p009",
+    "name": "Cheddar Cheese",
+    "category": "Dairy & Eggs",
+    "price": 4.99,
+    "unit": "8 oz",
+    "emoji": "🧀",
+    "description": "Sharp aged cheddar cheese, naturally smoked. Perfect for sandwiches and snacking.",
+    "inStock": true
+  },
+  {
+    "id": "p010",
+    "name": "Sourdough Bread",
+    "category": "Bakery",
+    "price": 4.49,
+    "unit": "loaf",
+    "emoji": "🍞",
+    "description": "Artisan sourdough bread with a crispy crust and tangy flavor. Baked fresh daily.",
+    "inStock": true
+  },
+  {
+    "id": "p011",
+    "name": "Croissants",
+    "category": "Bakery",
+    "price": 5.99,
+    "unit": "4 pack",
+    "emoji": "🥐",
+    "description": "Buttery, flaky croissants made with pure French butter. Baked to golden perfection.",
+    "inStock": true
+  },
+  {
+    "id": "p012",
+    "name": "Blueberry Muffins",
+    "category": "Bakery",
+    "price": 4.99,
+    "unit": "4 pack",
+    "emoji": "🧁",
+    "description": "Soft, moist muffins loaded with wild blueberries. A perfect breakfast treat.",
+    "inStock": true
+  },
+  {
+    "id": "p013",
+    "name": "Atlantic Salmon",
+    "category": "Meat & Seafood",
+    "price": 12.99,
+    "unit": "lb",
+    "emoji": "🐟",
+    "description": "Fresh Atlantic salmon fillets, sustainably sourced. Rich in omega-3 fatty acids.",
+    "inStock": true
+  },
+  {
+    "id": "p014",
+    "name": "Chicken Breast",
+    "category": "Meat & Seafood",
+    "price": 7.99,
+    "unit": "lb",
+    "emoji": "🍗",
+    "description": "Boneless, skinless chicken breast. Antibiotic-free and hormone-free.",
+    "inStock": true
+  },
+  {
+    "id": "p015",
+    "name": "Ground Beef",
+    "category": "Meat & Seafood",
+    "price": 8.49,
+    "unit": "lb",
+    "emoji": "🥩",
+    "description": "Premium 80/20 ground beef. Perfect for burgers, tacos, and pasta sauce.",
+    "inStock": true
+  },
+  {
+    "id": "p016",
+    "name": "Pasta Sauce",
+    "category": "Pantry Staples",
+    "price": 3.29,
+    "unit": "24 oz",
+    "emoji": "🍝",
+    "description": "Classic marinara sauce made with vine-ripened tomatoes, basil, and garlic.",
+    "inStock": true
+  },
+  {
+    "id": "p017",
+    "name": "Basmati Rice",
+    "category": "Pantry Staples",
+    "price": 5.99,
+    "unit": "2 lb",
+    "emoji": "🍚",
+    "description": "Premium aged basmati rice with long, fluffy grains. Naturally aromatic.",
+    "inStock": true
+  },
+  {
+    "id": "p018",
+    "name": "Extra Virgin Olive Oil",
+    "category": "Pantry Staples",
+    "price": 8.99,
+    "unit": "16.9 oz",
+    "emoji": "🫒",
+    "description": "Cold-pressed extra virgin olive oil from Italian olives. Rich and fruity flavor.",
+    "inStock": true
+  },
+  {
+    "id": "p019",
+    "name": "Peanut Butter",
+    "category": "Pantry Staples",
+    "price": 4.49,
+    "unit": "16 oz",
+    "emoji": "🥜",
+    "description": "Natural creamy peanut butter with no added sugar. Just peanuts and salt.",
+    "inStock": true
+  },
+  {
+    "id": "p020",
+    "name": "Orange Juice",
+    "category": "Beverages",
+    "price": 4.99,
+    "unit": "52 oz",
+    "emoji": "🍊",
+    "description": "Fresh-squeezed premium orange juice. Not from concentrate, no added sugar.",
+    "inStock": true
+  },
+  {
+    "id": "p021",
+    "name": "Sparkling Water",
+    "category": "Beverages",
+    "price": 5.49,
+    "unit": "12 pack",
+    "emoji": "💧",
+    "description": "Naturally carbonated sparkling water with a hint of lime. Zero calories.",
+    "inStock": true
+  },
+  {
+    "id": "p022",
+    "name": "Cold Brew Coffee",
+    "category": "Beverages",
+    "price": 6.99,
+    "unit": "32 oz",
+    "emoji": "☕",
+    "description": "Smooth, slow-steeped cold brew coffee. Bold flavor, less acidity.",
+    "inStock": true
+  },
+  {
+    "id": "p023",
+    "name": "Frozen Pizza",
+    "category": "Frozen Foods",
+    "price": 6.99,
+    "unit": "each",
+    "emoji": "🍕",
+    "description": "Stone-fired margherita pizza with mozzarella and fresh basil. Ready in 15 minutes.",
+    "inStock": true
+  },
+  {
+    "id": "p024",
+    "name": "Ice Cream",
+    "category": "Frozen Foods",
+    "price": 5.49,
+    "unit": "pint",
+    "emoji": "🍨",
+    "description": "Premium vanilla bean ice cream made with real Madagascar vanilla.",
+    "inStock": true
+  },
+  {
+    "id": "p025",
+    "name": "Frozen Berries Mix",
+    "category": "Frozen Foods",
+    "price": 4.99,
+    "unit": "12 oz",
+    "emoji": "🫐",
+    "description": "Flash-frozen berry mix with blueberries, raspberries, and blackberries.",
+    "inStock": true
+  },
+  {
+    "id": "p026",
+    "name": "Tortilla Chips",
+    "category": "Snacks",
+    "price": 3.49,
+    "unit": "13 oz",
+    "emoji": "🌮",
+    "description": "Crispy stone-ground corn tortilla chips. Lightly salted, perfect with salsa.",
+    "inStock": true
+  },
+  {
+    "id": "p027",
+    "name": "Dark Chocolate",
+    "category": "Snacks",
+    "price": 3.99,
+    "unit": "3.5 oz",
+    "emoji": "🍫",
+    "description": "72% cacao dark chocolate bar. Smooth, rich, and ethically sourced.",
+    "inStock": true
+  },
+  {
+    "id": "p028",
+    "name": "Mixed Nuts",
+    "category": "Snacks",
+    "price": 7.99,
+    "unit": "16 oz",
+    "emoji": "🥜",
+    "description": "Premium roasted mixed nuts with almonds, cashews, pecans, and walnuts.",
+    "inStock": true
+  },
+  {
+    "id": "p029",
+    "name": "Green Tea",
+    "category": "Beverages",
+    "price": 4.29,
+    "unit": "20 bags",
+    "emoji": "🍵",
+    "description": "Organic Japanese green tea. Delicate flavor with natural antioxidants.",
+    "inStock": true
+  },
+  {
+    "id": "p030",
+    "name": "Honey",
+    "category": "Pantry Staples",
+    "price": 6.99,
+    "unit": "12 oz",
+    "emoji": "🍯",
+    "description": "Raw, unfiltered wildflower honey from local apiaries. Pure and natural.",
+    "inStock": true
+  }
+]
